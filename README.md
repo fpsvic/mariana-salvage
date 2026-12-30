@@ -1,6 +1,6 @@
 # Mariana Salvage
 
-**[Download the free Windows game](https://github.com/fpsvic/mariana-salvage/releases/download/v0.1.0/Mariana-Salvage-Windows.zip)** · 266 MiB ZIP · [Release notes](https://github.com/fpsvic/mariana-salvage/releases/tag/v0.1.0) · [Pilot guide](PLAY.txt)
+**[Download the free Windows game](https://github.com/fpsvic/mariana-salvage/releases/download/v0.1.0/Mariana-Salvage-Windows.zip)** · 266 MiB ZIP · [Screenshots and setup](https://fpsvic.github.io/mariana-salvage/) · [Release notes](https://github.com/fpsvic/mariana-salvage/releases/tag/v0.1.0) · [Pilot guide](PLAY.txt)
 
 [![Mariana Salvage title screen inside Kestrel at the launch ring](images/cover.png)](https://github.com/fpsvic/mariana-salvage/releases/download/v0.1.0/Mariana-Salvage-Windows.zip)
 

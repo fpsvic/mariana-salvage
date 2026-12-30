@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 188" role="img" aria-label="Mariana Salvage">
+ <g fill="#e3f6f4">
+  <path transform="translate(0 0)" d="M0 0 19 0 19 100 0 100ZM77 0 96 0 96 100 77 100ZM11 0 24 0 53 58 42 78ZM72 0 85 0 54 78 42 78Z"/>
+  <path transform="translate(109 0)" d="M30 0 51 0 21 100 0 100ZM39 0 60 0 90 100 69 100ZM24 64 66 64 66 80 24 80Z"/>
+  <path transform="translate(213 0)" d="M0 0 20 0 20 100 0 100ZM0 0 63 0 80 17 0 17ZM60 14 80 17 80 47 60 50ZM29 46 80 46 63 63 29 63ZM34 62 57 62 84 100 60 100Z"/>
+  <path transform="translate(316 0)" d="M0 0 20 0 20 100 0 100Z"/>
+  <path transform="translate(355 0)" d="M30 0 51 0 21 100 0 100ZM39 0 60 0 90 100 69 100ZM24 64 66 64 66 80 24 80Z"/>
+  <path transform="translate(462 0)" d="M0 0 19 0 19 100 0 100ZM65 0 84 0 84 100 65 100ZM1 0 23 0 83 100 61 100Z"/>
+  <path transform="translate(560 0)" d="M30 0 51 0 21 100 0 100ZM39 0 60 0 90 100 69 100ZM24 64 66 64 66 80 24 80Z"/>
+ </g>
+ <g fill="#68e6de">
+  <path transform="translate(0.00 129) scale(.795 .585)" d="M15 0 78 0 78 16 0 16ZM0 15 18 15 18 44 0 44ZM0 42 65 42 80 58 15 58ZM62 56 80 56 80 85 62 85ZM0 84 80 84 65 100 0 100Z"/>
+  <path transform="translate(97.72 129) scale(.707 .585)" d="M30 0 51 0 21 100 0 100ZM39 0 60 0 90 100 69 100ZM24 64 66 64 66 80 24 80Z"/>
+  <path transform="translate(195.44 129) scale(.795 .585)" d="M0 0 18 0 18 100 0 100ZM0 84 77 84 77 100 0 100Z"/>
+  <path transform="translate(293.16 129) scale(.707 .585)" d="M0 0 21 0 51 100 30 100ZM69 0 90 0 60 100 39 100Z"/>
+  <path transform="translate(390.88 129) scale(.707 .585)" d="M30 0 51 0 21 100 0 100ZM39 0 60 0 90 100 69 100ZM24 64 66 64 66 80 24 80Z"/>
+  <path transform="translate(488.60 129) scale(.795 .585)" d="M15 0 80 0 80 16 0 16ZM0 15 18 15 18 85 0 85ZM62 44 80 44 80 86 62 86ZM38 44 80 44 80 60 38 60ZM0 84 80 84 80 100 15 100Z"/>
+  <path transform="translate(586.32 129) scale(.795 .585)" d="M0 0 18 0 18 100 0 100ZM0 0 80 0 80 16 0 16ZM0 42 65 42 65 58 0 58ZM0 84 80 84 80 100 0 100Z"/>
+ </g>
+</svg>
