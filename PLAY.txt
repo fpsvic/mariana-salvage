@@ -1,0 +1,63 @@
+MARIANA SALVAGE
+Kestrel  /  Sirena Trench
+
+Three distress calls are still coming from the convoy. Recover each black box
+and bring all three back up to 1,500 m. Something below can hear the boat.
+
+START
+
+On Windows, extract the whole game folder. Open MarianaSalvage.exe next to
+the Engine folder. Use a DirectX 12 graphics card with Shader Model 6.
+The game starts in a window. Alt + Enter switches fullscreen.
+
+Enter or left click starts the dive. H opens the controls. Reading them pauses
+a dive, including your oxygen use. P or Esc also pauses and resumes.
+Press End on the title, pause screen or debrief to exit.
+
+FIRST DIVE
+
+1. Hold Tab and W to follow the diamond through the launch ring. The diamond
+   leads you around bends. The round sonar scope shows the active recorder,
+   your bearing and range. Let go of Tab for free steering.
+
+2. Approach the orange case slowly. Release W and hold X to brake. When the
+   marker turns amber, press and hold E for 3.2 seconds within 18 m and keep
+   the cable clear of obstacles. Correct for the current with short inputs.
+   If you were already holding E to rise, release and press it again.
+
+3. Watch the BOXES panel. After Nadir, release thrust and hold Tab to turn
+   toward the mooring. Follow the channel back up to 1,500 m.
+
+4. Sonar and bright lights draw attention. If the clicks close in, switch off
+   the lights, stop pinging, release the winch and cut thrust. Hold X to slow
+   down. Wait in the dark until the contact passes. Beware of drift.
+
+HELM
+
+W / S                  Ahead / astern
+A / D                  Strafe left / right
+Mouse                  Steer in yaw and pitch
+Q / E                  Dive / rise when out of reach of a black box
+Left Ctrl              Rise vertically, even near a black box
+Z / C                  Roll left / right
+V                      Hold to level out
+Tab                    Hold to face the navigation diamond
+Left Shift             Faster thrust
+X                      Brake
+F                      Toggle floodlights
+Space                  Active sonar for 4 seconds
+E within 18 m          Hold to recover a black box
+R                      Start a fresh dive from the debrief
+
+EMERGENCIES
+
+Heavy impacts and excess depth can trip the two breakers at lower right.
+Hold the right mouse button, aim at a handle and left click it. Alternatively,
+press 2 to restore drive or 1 to reset the lamps. Use F to turn them back on.
+
+Below 4,250 m the pressure can destroy the hull. Restore drive and use Left
+Ctrl to climb. Watch the oxygen dial and hull gauge. Turning off the lights
+lets the battery recharge. No sound device is required to follow the cues.
+
+A dive lasts one session. R clears the previous result. There are no mid-dive
+saves. The cockpit uses flashing red emergency lighting and sudden sounds.
