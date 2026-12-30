@@ -1,63 +1,116 @@
-MARIANA SALVAGE
-Kestrel  /  Sirena Trench
+MARIANA SALVAGE    /    EXPEDITION
+Kestrel    /    Sirena Trench
 
-Three distress calls are still coming from the convoy. Recover each black box
-and bring all three back up to 1,500 m. Something below can hear the boat.
+Three distress calls are still coming from the convoy. Bring all three
+black boxes back to 1,500 m. Something below can hear the boat.
 
-START
+GET UNDER WAY
 
-On Windows, extract the whole game folder. Open MarianaSalvage.exe next to
-the Engine folder. Use a DirectX 12 graphics card with Shader Model 6.
-The game starts in a window. Alt + Enter switches fullscreen.
+Extract the entire folder. Open MarianaSalvage.exe beside the Engine
+folder. Press F11 or Alt + Enter to switch to fullscreen or back.
 
-Enter or left click starts the dive. H opens the controls. Reading them pauses
-a dive, including your oxygen use. P or Esc also pauses and resumes.
-Press End on the title, pause screen or debrief to exit.
+M switches between Expedition and Classic at the title. Enter or a click
+starts the dive. H opens the controls and pauses the dive. Tab in the
+controls opens the Expedition field guide. Enter resumes. Esc and P also
+pause and resume. Press End on a menu to quit.
 
-FIRST DIVE
+YOUR FIRST DIVE
 
-1. Hold Tab and W to follow the diamond through the launch ring. The diamond
-   leads you around bends. The round sonar scope shows the active recorder,
-   your bearing and range. Let go of Tab for free steering.
+1. Hold Tab + W to follow the diamond through the launch ring. The safe
+   center line takes you to all three recorders. Release Tab to steer
+   manually. Shift gives flank speed. Brake with X before reaching a wreck.
 
-2. Approach the orange case slowly. Release W and hold X to brake. When the
-   marker turns amber, press and hold E for 3.2 seconds within 18 m and keep
-   the cable clear of obstacles. Correct for the current with short inputs.
-   If you were already holding E to rise, release and press it again.
+2. Hold E to reel in a recorder within 18 m. Keep a clear line to the
+   case. A normal recovery takes 3.2 seconds. In Expedition, keep E held
+   and click once as the white pin crosses gold for a faster pull and
+   triple recorder value. The gold window is 1.50 to 1.60 seconds into
+   the pull. You can ignore the timing and still finish.
 
-3. Watch the BOXES panel. After Nadir, release thrust and hold Tab to turn
-   toward the mooring. Follow the channel back up to 1,500 m.
+3. In Expedition, use 1, 2 or 3 to fit one module after each recovery.
+   The other two are left behind. Two matching tags unlock a bonus. Take
+   a moment to plan. The dive and your oxygen clock stop while you choose.
 
-4. Sonar and bright lights draw attention. If the clicks close in, switch off
-   the lights, stop pinging, release the winch and cut thrust. Hold X to slow
-   down. Wait in the dark until the contact passes. Beware of drift.
+4. After Nadir, release thrust, hold Tab to turn, then add W to head
+   home. On the return, the small circular plot shows the safe channel.
+   The white dot is you. The dotted ring previews its next size. Each
+   closure makes staying outside more dangerous. Reach 1,500 m to finish.
 
-HELM
+HELM    /    BOTH MODES
 
-W / S                  Ahead / astern
-A / D                  Strafe left / right
-Mouse                  Steer in yaw and pitch
-Q / E                  Dive / rise when out of reach of a black box
-Left Ctrl              Rise vertically, even near a black box
-Z / C                  Roll left / right
-V                      Hold to level out
-Tab                    Hold to face the navigation diamond
-Left Shift             Faster thrust
-X                      Brake
-F                      Toggle floodlights
-Space                  Active sonar for 4 seconds
-E within 18 m          Hold to recover a black box
-R                      Start a fresh dive from the debrief
+W / S           Ahead / astern             A / D         Strafe
+Mouse           Look and steer             Q / E         Dive / rise
+Left Ctrl       Rise even near a box       Z / C         Roll
+V               Level the boat             X             Brake
+Tab             Face the guide             Left Shift    Flank speed
+Space           Sonar for four seconds     F             Floodlights
+Hold E          Recover a recorder         R at debrief  Fresh dive
 
-EMERGENCIES
+EXPEDITION    /    OPTIONAL SALVAGE
 
-Heavy impacts and excess depth can trip the two breakers at lower right.
-Hold the right mouse button, aim at a handle and left click it. Alternatively,
-press 2 to restore drive or 1 to reset the lamps. Use F to turn them back on.
+Hold T + W near a fork to steer into the faster, mined lane. It pays
+three times the base value. The first group is a harmless drill. Later
+groups can damage you. Either lane gives one catch per pair. Catch the
+next pod within two seconds to continue the combo.
 
-Below 4,250 m the pressure can destroy the hull. Restore drive and use Left
-Ctrl to climb. Watch the oxygen dial and hull gauge. Turning off the lights
-lets the battery recharge. No sound device is required to follow the cues.
+Press B to bank loose cargo. Each catch adds 25% to the base value of
+the next catch until you bank. Any damaging hit clears loose cargo.
+You can still bank on the extraction screen. Restarting or leaving
+discards anything you haven't banked.
 
-A dive lasts one session. R clears the previous result. There are no mid-dive
-saves. The cockpit uses flashing red emergency lighting and sudden sounds.
+The first catch at each fork and each side locker starts a two-second
+sample scan. A rare core is worth 1,600 points. A common sample pays 80.
+If you go 29 draws without a rare, the next one is guaranteed.
+
+Two CURRENT modules double high-speed catches in the mined lane.
+Two CHARGE modules let a correct counter spread to nearby mines.
+Two VEIL modules shake off pursuit when you bank a nonempty haul.
+
+A mine locks its position when it winds up. Press the key in its warning.
+A triangle is Arc, a square is Net and a circle is Echo.
+
+Against ARC     press 4 for NET
+Against NET     press 5 for ECHO
+Against ECHO    press 3 for ARC
+
+You can also tap X just before a strike to dodge. Hold A or D to choose
+a side. X also cuts short the recovery from a successful counter. A
+missed counter keeps the channel busy. A fresh safe pod can refill the
+dodge. You can still hit the wall, so watch where you are going.
+
+Power comes from pickups, recoveries and successful counters. R spends
+65 charge to restore up to 32 hull. Y spends 100 to repel nearby threats
+and shield the hull for ten seconds. A single emergency seal can keep
+you alive at one hull if a heavy hit lands from 22 hull or more.
+
+Nadir unlocks the tow. On the return, hold T near a sealed locker.
+Click once the lock turns green. You can also click away from a locker
+for a forward burst. Brake to cancel. A recovered locker refills the tow.
+
+Watch the bubbles above the channel. A sonar sweep can help you find a
+fast current. You will need a clean, fast approach to catch one.
+
+STEALTH AND REPAIRS
+
+Sonar and lights attract attention. When the clicks close in, turn off
+the lights, stop pinging, release the winch and cut thrust. Hold X to
+slow down. Wait in the dark until the contact passes. Beware of drift.
+
+An impact or excess depth can trip the two breakers at lower right.
+Hold the right mouse button, point at a handle and click it. You can
+also press 2 to restore drive and 1 to reset lamps. F switches them on.
+Below 4,250 m, restore the drive and use Left Ctrl to climb.
+
+RETRIES AND RECORDS
+
+R on the debrief starts a new scored dive. After a loss, Enter retries
+from the last refit in practice if you reached a wreck. Practice leaves
+your records alone. The checkpoint lasts only for this session.
+
+G shows or hides your fastest successful Expedition. H then Tab opens
+settings for N (tow aim assist), K (camera lead) and G (ghost). Your best
+time, track, bank record, best progress, sample counter and preferences
+stay on this PC. The game needs no account or network connection.
+
+Requires Windows x64, a DirectX 12 GPU with Shader Model 6 support,
+and the Microsoft Visual C++ v14 x64 runtime. The ZIP does not install
+system software. The cockpit includes flashing lights and sudden sounds.
