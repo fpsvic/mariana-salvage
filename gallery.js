@@ -6,6 +6,65 @@
   const dialog = get('viewer');
   const expand = get('enlarge');
   const large = get('full');
+  const reel = get('trailer');
+  const film = get('gameplay');
+  const play = get('play-trailer');
+  const fallback = get('video-error');
+  const shots = get('show-shots');
+  const back = get('show-trailer');
+  let playbackFailed = false;
+  // Keep native playback and caption controls available without scripting.
+  function resetPoster() {
+    film.controls = false;
+    play.hidden = false;
+  }
+  function showFallback() {
+    playbackFailed = true;
+    film.controls = true;
+    play.hidden = true;
+    fallback.hidden = reel.hidden;
+  }
+  film.addEventListener('error', showFallback);
+  if (film.error || !film.canPlayType('video/mp4')) showFallback();
+  else resetPoster();
+  play.addEventListener('click', async () => {
+    play.hidden = true;
+    film.controls = true;
+    film.focus({preventScroll:true});
+    try {
+      await film.play();
+    } catch (error) {
+      if (error.name !== 'AbortError') showFallback();
+    }
+  });
+  film.addEventListener('playing', () => {
+    playbackFailed = false;
+    fallback.hidden = true;
+    film.controls = true;
+    play.hidden = true;
+  });
+  film.addEventListener('ended', () => {
+    const focused = document.activeElement === film;
+    resetPoster();
+    if (focused) play.focus({preventScroll:true});
+  });
+  function showGallery(show) {
+    if (show) film.pause();
+    reel.hidden = shots.hidden = get('film-caption').hidden = show;
+    expand.hidden = back.hidden = get('shot-caption').hidden = get('shot-controls').hidden = !show;
+    fallback.hidden = show || !playbackFailed;
+    const target = show ? expand : (play.hidden ? film : play);
+    target.focus({preventScroll:true});
+  }
+  shots.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    showGallery(true);
+  });
+  back.addEventListener('click', () => showGallery(false));
+  window.addEventListener('hashchange', () => {
+    if (location.hash === '#trailer' && reel.hidden) showGallery(false);
+  });
   const captions = [
     ['sonar', 'Active sonar', frame.alt],
     ['aster', 'Aster wreck', 'Kestrel’s floodlights pick out the broken red hull of Aster in dark blue water.'],
@@ -49,7 +108,6 @@
   document.querySelectorAll('[data-step]').forEach(button => {
     button.addEventListener('click', () => step(Number(button.dataset.step)));
   });
-  gallery.querySelector('.controls').hidden = false;
   if (typeof dialog.showModal === 'function') {
     expand.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
@@ -64,7 +122,7 @@
   }
   for (const panel of [gallery,dialog]) {
     panel.addEventListener('keydown', event => {
-      if (event.ctrlKey || event.altKey || event.metaKey || event.shiftKey) return;
+      if (!reel.hidden || event.ctrlKey || event.altKey || event.metaKey || event.shiftKey) return;
       if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
         event.preventDefault();
         step(event.key === 'ArrowRight' ? 1 : -1);

@@ -2,7 +2,9 @@
 
 **[Download the free Windows game](https://github.com/fpsvic/mariana-salvage/releases/download/v0.2.0/Mariana-Salvage-Expedition-Windows.zip)** · 265 MiB ZIP · [Screenshots and setup](https://fpsvic.github.io/mariana-salvage/) · [Release notes](https://github.com/fpsvic/mariana-salvage/releases/tag/v0.2.0) · [Pilot guide](PLAY.txt)
 
-[![Expedition title screen inside Kestrel at the launch ring](images/cover.png)](https://github.com/fpsvic/mariana-salvage/releases/download/v0.2.0/Mariana-Salvage-Expedition-Windows.zip)
+**[▶ Watch the 30-second gameplay trailer](https://fpsvic.github.io/mariana-salvage/#trailer)** · [Download the MP4](https://github.com/fpsvic/mariana-salvage/releases/download/v0.2.0/Mariana-Salvage-Expedition.mp4)
+
+[![Watch Expedition gameplay from Kestrel’s cockpit as sonar lights up the launch ring](images/expedition-trailer.jpg)](https://fpsvic.github.io/mariana-salvage/#trailer)
 
 Sonar reveals the trench for four seconds. It also gives away your position. Recover three black boxes at depths of up to 4,200 m and get Kestrel back to the lift at 1,500 m.
 
